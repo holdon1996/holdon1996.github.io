@@ -11,7 +11,7 @@
 </head>
 <body>
   <h1>Privacy policy</h1>
-  <p>Effective 19 December 2026. This policy covers Video Uploader, a personal tool that the channel owner runs on their own computer.</p>
+  <p>Effective 22 December 2026. This policy covers Video Uploader, a personal tool that the channel owner runs on their own computer.</p>
 
   <h2>Data the app accesses</h2>
   <p>When you sign in with Google, the app asks for these YouTube permissions:</p>
@@ -21,18 +21,26 @@
     <li><code>yt-analytics.readonly</code> to read your channel's YouTube Analytics reports.</li>
     <li><code>youtube.force-ssl</code> to edit your own videos' metadata and post comments on them.</li>
   </ul>
+  <p>When you connect a Facebook Page that you manage, the app asks for these Facebook permissions:</p>
+  <ul>
+    <li><code>pages_show_list</code> to find the Page you chose.</li>
+    <li><code>pages_read_engagement</code> to read the Page's name and the status of its posts.</li>
+    <li><code>pages_manage_posts</code> to publish and schedule your own videos and posts on the Page.</li>
+  </ul>
+  <p>The app does not read your Facebook profile, friends or messages, or data about the people who follow the Page.</p>
 
   <h2>How the data is used</h2>
   <p>The app uses this data only to publish your videos and to report to you on how your channel performs. It does not sell the data, use it for advertising, or share it with anyone else. Channel statistics may be shown to AI assistants that you use to plan your own content.</p>
 
   <h2>Storage</h2>
-  <p>The sign-in token and any reports stay on your computer. The app has no server and keeps no copy of your data elsewhere.</p>
+  <p>The sign-in tokens (Google and Facebook Page) and any reports stay on your computer. The app has no server and keeps no copy of your data elsewhere.</p>
 
   <h2>Google API Services</h2>
   <p>Video Uploader's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
-  <h2>Removing access</h2>
-  <p>You can revoke the app's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. To remove stored data, delete the token file from the app's <code>data</code> folder on your computer.</p>
+  <h2 id="data-deletion">Removing access and deleting data</h2>
+  <p>For Facebook, remove Video Uploader under <a href="https://www.facebook.com/settings?tab=business_tools">Settings, Business integrations</a>, then delete the Page's token file from the app's <code>data/facebook_tokens</code> folder on your computer. No other copy exists.</p>
+  <p>For Google, you can revoke the app's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. To remove stored data, delete the token file from the app's <code>data</code> folder on your computer.</p>
 
   <h2>Contact</h2>
   <p>Questions: open an issue at <a href="https://github.com/holdon1996/holdon1996.github.io/issues">github.com/holdon1996/holdon1996.github.io</a>.</p>
